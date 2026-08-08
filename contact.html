@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Tech'nSyntax</title>
+  <meta name="description" content="Get in touch with Tech'nSyntax to start a web, analytics, AI, digital services, training or design project.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.technsyntax.example/contact.html">
+  <meta name="theme-color" content="#2563EB">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tech'nSyntax">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Contact — Tech'nSyntax">
+  <meta property="og:description" content="Get in touch to start a web, analytics, AI, digital services, training or design project.">
+  <meta property="og:url" content="https://www.technsyntax.example/contact.html">
+  <meta property="og:image" content="https://www.technsyntax.example/images/og/og-image.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Contact Tech'nSyntax">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact — Tech'nSyntax">
+  <meta name="twitter:description" content="Get in touch to start a web, analytics, AI, digital services, training or design project.">
+  <meta name="twitter:image" content="https://www.technsyntax.example/images/og/og-image.webp">
+  <meta name="twitter:image:alt" content="Contact Tech'nSyntax">
+
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Structured data: Organization contact point + ContactPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.technsyntax.example/#organization",
+        "name": "Tech'nSyntax",
+        "url": "https://www.technsyntax.example/",
+        "logo": "https://www.technsyntax.example/icons/favicon.svg",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "hello@technsyntax.example",
+            "telephone": "+1-000-000-0000",
+            "areaServed": "Worldwide",
+            "availableLanguage": "English"
+          }
+        ]
+      },
+      {
+        "@type": "ContactPage",
+        "@id": "https://www.technsyntax.example/contact.html#webpage",
+        "url": "https://www.technsyntax.example/contact.html",
+        "name": "Contact — Tech'nSyntax",
+        "isPartOf": { "@id": "https://www.technsyntax.example/#website" },
+        "about": { "@id": "https://www.technsyntax.example/#organization" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* Mobile-first base: both stacked into a single column. Enhanced at
+       540px+ (form fields have room to pair up) and 900px+ (info column
+       and form sit side by side). */
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-xl); align-items: start; }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: var(--space-md); }
+    @media (min-width: 540px) { .form-row { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .contact-grid { grid-template-columns: 0.85fr 1.15fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="index.html" class="logo">
+        <img src="icons/favicon.svg" alt="Tech'nSyntax" aria-hidden="true">
+        Tech<span class="logo-dot">'n</span>Syntax
+      </a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="is-active">Contact</a></li>
+        <li class="nav-cta-mobile"><a href="contact.html" class="btn btn--primary btn--full">Start Project</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn--primary btn--sm">Start Project</a>
+      </div>
+    </nav>
+    <div class="nav-overlay"></div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-header container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <span class="eyebrow">contact.send()</span>
+      <h1>Let's start the conversation</h1>
+      <p class="section-head" style="margin-top:var(--space-sm);">Tell us about your project and we'll get back to you shortly.</p>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <!-- Contact info -->
+        <div class="reveal">
+          <h3>Contact Information</h3>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">@</span>
+            <div>
+              <h4 style="margin-bottom:2px;">Email</h4>
+              <p class="mb-0"><a href="mailto:hello@technsyntax.example">hello@technsyntax.example</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">#</span>
+            <div>
+              <h4 style="margin-bottom:2px;">Phone</h4>
+              <p class="mb-0"><a href="tel:+10000000000">+1 (000) 000-0000</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">&gt;</span>
+            <div>
+              <h4 style="margin-bottom:2px;">Location</h4>
+              <p class="mb-0">Remote-first, serving clients worldwide</p>
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <h4>Response Time</h4>
+          <p>We typically reply within one business day.</p>
+        </div>
+
+        <!-- Contact form -->
+        <div class="card reveal">
+          <div class="form-success" role="status">Thanks — your message has been prepared. We'll be in touch soon.</div>
+          <form class="js-contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+                <span class="form-error">Please enter your name (min. 2 characters).</span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+                <span class="form-error">Please enter a valid email address.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 (000) 000-0000">
+                <span class="form-error">Please enter a valid phone number.</span>
+              </div>
+              <div class="form-group">
+                <label for="service">Service <span class="required">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option value="web-development">Web Development</option>
+                  <option value="data-analytics">Data Analytics</option>
+                  <option value="ai-solutions">AI Solutions</option>
+                  <option value="digital-services">Digital Services</option>
+                  <option value="technical-training">Technical Training</option>
+                  <option value="uiux-design">UI/UX &amp; Graphic Design</option>
+                </select>
+                <span class="form-error">Please select a service.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <textarea id="message" name="message" placeholder="Tell us a bit about your project..." required></textarea>
+              <span class="form-error">Please enter a message (min. 10 characters).</span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">&lt;/&gt;</span>
+            Tech<span class="logo-dot">'n</span>Syntax
+          </a>
+          <p class="footer-desc">Digital transformation services and practical technical education for growing businesses.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter / X">X</a>
+            <a href="#" aria-label="GitHub">gh</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#web-development">Web Development</a></li>
+            <li><a href="services.html#data-analytics">Data Analytics</a></li>
+            <li><a href="services.html#ai-solutions">AI Solutions</a></li>
+            <li><a href="academy.html">Academy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@technsyntax.example">hello@technsyntax.example</a></li>
+            <li><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+            <li><span>Remote &amp; on-site</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="js-year">2026</span> Tech'nSyntax. All rights reserved.</span>
+        <span>Built with HTML, CSS &amp; JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
